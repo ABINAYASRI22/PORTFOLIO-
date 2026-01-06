@@ -1,0 +1,320 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="UTF-8">
+<title>Abinayasri S | B.Sc Computer Science Portfolio</title>
+
+<style>
+:root {
+  --bg: #0b1120;
+  --card: #111827;
+  --accent: #22d3ee;
+  --text: #e5e7eb;
+  --muted: #9ca3af;
+}
+
+* {
+  margin: 0;
+  padding: 0;
+  box-sizing: border-box;
+  font-family: "Segoe UI", sans-serif;
+}
+
+body {
+  background: var(--bg);
+  color: var(--text);
+  line-height: 1.6;
+}
+
+/* NAVBAR */
+nav {
+  position: fixed;
+  top: 0;
+  width: 100%;
+  padding: 18px 60px;
+  display: flex;
+  justify-content: space-between;
+  align-items: center;
+  background: rgba(17,24,39,0.9);
+  backdrop-filter: blur(10px);
+  z-index: 100;
+}
+
+nav h2 { color: var(--accent); }
+
+nav ul {
+  display: flex;
+  list-style: none;
+}
+
+nav ul li { margin-left: 30px; }
+
+nav ul li a {
+  text-decoration: none;
+  color: var(--text);
+  font-weight: 500;
+}
+
+nav ul li a:hover { color: var(--accent); }
+
+/* HERO */
+.hero {
+  min-height: 100vh;
+  display: grid;
+  grid-template-columns: 1.3fr 1fr;
+  align-items: center;
+  padding: 140px 80px;
+  gap: 60px;
+}
+
+.hero h1 { font-size: 52px; }
+.hero h1 span { color: var(--accent); }
+
+.hero p {
+  margin: 20px 0 35px;
+  font-size: 18px;
+  color: var(--muted);
+}
+
+.hero button {
+  padding: 14px 32px;
+  border: none;
+  background: var(--accent);
+  color: black;
+  font-weight: bold;
+  border-radius: 8px;
+  cursor: pointer;
+}
+
+.profile-card {
+  background: linear-gradient(145deg, #020617, #111827);
+  padding: 40px;
+  border-radius: 20px;
+  box-shadow: 0 25px 50px rgba(0,0,0,0.6);
+}
+
+.profile-card h3 {
+  color: var(--accent);
+  margin-bottom: 15px;
+}
+
+/* SECTIONS */
+section { padding: 100px 80px; }
+
+section h2 {
+  font-size: 34px;
+  margin-bottom: 50px;
+  text-align: center;
+}
+
+/* ABOUT */
+.about {
+  max-width: 900px;
+  margin: auto;
+  text-align: center;
+  color: var(--muted);
+  font-size: 17px;
+}
+
+/* TIMELINE */
+.timeline {
+  max-width: 900px;
+  margin: auto;
+}
+
+.timeline-item {
+  background: var(--card);
+  padding: 25px;
+  margin-bottom: 25px;
+  border-radius: 15px;
+  border-left: 6px solid var(--accent);
+}
+
+/* SKILLS */
+.skills {
+  display: grid;
+  grid-template-columns: repeat(auto-fit, minmax(180px, 1fr));
+  gap: 25px;
+}
+
+.skill {
+  background: var(--card);
+  padding: 25px;
+  border-radius: 15px;
+  text-align: center;
+  transition: transform 0.3s;
+}
+
+.skill:hover { transform: translateY(-10px); }
+
+/* EXPERIENCE */
+.experience {
+  max-width: 900px;
+  margin: auto;
+}
+
+.exp-card {
+  background: linear-gradient(145deg, #020617, #111827);
+  padding: 35px;
+  border-radius: 18px;
+  box-shadow: 0 15px 35px rgba(0,0,0,0.5);
+}
+
+/* PROJECT */
+.project-card {
+  max-width: 900px;
+  margin: auto;
+  background: linear-gradient(145deg, #020617, #111827);
+  padding: 35px;
+  border-radius: 18px;
+  box-shadow: 0 15px 35px rgba(0,0,0,0.5);
+}
+
+/* CONTACT */
+.contact {
+  background: #020617;
+  text-align: center;
+}
+
+.contact p {
+  margin: 10px 0;
+  color: var(--muted);
+}
+
+/* FOOTER */
+footer {
+  background: black;
+  text-align: center;
+  padding: 20px;
+  color: var(--muted);
+}
+</style>
+</head>
+
+<body>
+
+<nav>
+  <h2>Abinayasri S</h2>
+  <ul>
+    <li><a href="#about">About</a></li>
+    <li><a href="#education">Education</a></li>
+    <li><a href="#internship">Internship</a></li>
+    <li><a href="#project">Project</a></li>
+    <li><a href="#skills">Skills</a></li>
+    <li><a href="#contact">Contact</a></li>
+  </ul>
+</nav>
+
+<section class="hero">
+  <div>
+    <h1>Hello, I'm <span>Abinayasri S</span></h1>
+    <p>
+      B.Sc Computer Science student with a strong interest in
+      Artificial Intelligence, Machine Learning, and applied software systems.
+    </p>
+    <button onclick="scrollToSection('contact')">Contact Me</button>
+  </div>
+
+  <div class="profile-card">
+    <h3>Academic Profile</h3>
+    <p>🎓 III Year UG — B.Sc Computer Science</p>
+    <p>🏫 PSGR Krishnammal College for Women</p>
+    <p>📍 Coimbatore, Tamil Nadu</p>
+    <p>💼 Internship & Academic Project Experience</p>
+  </div>
+</section>
+
+<section id="about">
+  <h2>About Me</h2>
+  <p class="about">
+    I am a third-year undergraduate student pursuing B.Sc Computer Science at
+    PSGR Krishnammal College for Women. I am passionate about Artificial
+    Intelligence and Machine Learning and enjoy applying theoretical concepts
+    to real-world scenarios. I am a disciplined learner with strong analytical
+    thinking and adaptability.
+  </p>
+</section>
+
+<section id="education">
+  <h2>Education</h2>
+  <div class="timeline">
+    <div class="timeline-item">
+      <h3>B.Sc Computer Science (III Year)</h3>
+      <p>PSGR Krishnammal College for Women, Coimbatore</p>
+    </div>
+    <div class="timeline-item">
+      <h3>Schooling</h3>
+      <p>Sri Krishna Matric Higher Secondary School, Dindigul</p>
+    </div>
+  </div>
+</section>
+
+<section id="internship">
+  <h2>Internship Experience</h2>
+  <div class="experience">
+    <div class="exp-card">
+      <h3 style="color: var(--accent);">POS Billing Software Intern</h3>
+      <p><strong>Organization:</strong> Jayakumar Garments</p>
+      <p><strong>Industry:</strong> Retail Store</p>
+      <p><strong>Location:</strong> Tirupur</p>
+      <p>
+        Completed an internship focused on POS billing software used in retail
+        operations. Gained practical exposure to billing workflows, inventory
+        management, customer transactions, and daily operational processes.
+        This experience helped bridge academic learning with real-time business
+        applications.
+      </p>
+    </div>
+  </div>
+</section>
+
+<section id="project">
+  <h2>Academic Project</h2>
+  <div class="project-card">
+    <h3 style="color: var(--accent);">
+      Document Analysis Using RAG Chatbot
+    </h3>
+    <p><strong>Domain:</strong> Artificial Intelligence & Machine Learning</p>
+    <p><strong>Concepts:</strong> Retrieval-Augmented Generation (RAG), LLMs</p>
+    <p>
+      Developing an AI-based document analysis system using Retrieval-Augmented
+      Generation integrated with Large Language Models. The system enables
+      intelligent question answering from documents by retrieving relevant
+      content and generating accurate responses, improving efficiency in
+      information access.
+    </p>
+  </div>
+</section>
+
+<section id="skills">
+  <h2>Skills & Core Strengths</h2>
+  <div class="skills">
+    <div class="skill">Python (Basics)</div>
+    <div class="skill">AI & ML Fundamentals</div>
+    <div class="skill">LLM & RAG Concepts</div>
+    <div class="skill">POS Billing Software</div>
+    <div class="skill">Analytical Thinking</div>
+    <div class="skill">Problem Solving</div>
+    <div class="skill">Quick Learner</div>
+    <div class="skill">Time Management</div>
+  </div>
+</section>
+
+<section id="contact" class="contact">
+  <h2>Contact</h2>
+  <p>Email: abinayasri076173@email.com</p>
+  <p>Location: Tamil Nadu, India</p>
+</section>
+
+<footer>
+  © 2026 Abinayasri S | B.Sc Computer Science Portfolio
+</footer>
+
+<script>
+function scrollToSection(id) {
+  document.getElementById(id).scrollIntoView({ behavior: "smooth" });
+}
+</script>
+
+</body>
+</html>
